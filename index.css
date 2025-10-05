@@ -1,0 +1,105 @@
+html,body{
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+h1{
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+}
+
+.header{
+    background-color: #6943FF;
+    height: 285px;
+    margin-top: -22px;
+
+ 
+}
+
+#input-el{
+    height: 10px;
+    width: 40px;
+    padding: 25px;
+    background: #6943FF;
+    border: 2px solid #B295FF;
+    border-radius: 5px;
+    font-size: 35px;
+    font-weight: bold;
+    color: white;
+   
+}
+#input-el:focus{
+    outline: none;
+    border: 2px solid #B295FF;
+}
+
+input::placeholder{
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+   text-align: center;
+}
+
+.input-section{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+button{
+    width: 100px;
+    height: 42px;
+    background: white;
+    border-radius: 5px;
+    border: none;
+    font-size: 15px;
+
+}
+
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    background: #F4F4F4;
+    width: 100%;
+    min-height: 550px;
+}
+
+.section-one{
+    background: white;
+    width:500px;
+    height:100px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 3px;
+    margin-top: 10px;
+   
+}
+
+.section-two{
+    background: white;
+    width:500px;
+    height:100px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 3px;
+   
+}
+.section-three{
+    background: white;
+    width:500px;
+    height:100px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 3px;
+  
+   
+}
